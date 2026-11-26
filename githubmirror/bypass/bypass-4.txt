@@ -1,9 +1,9 @@
-#profile-title: bypass-4.txt t.me/rjsxrd
+#profile-title: ❄️Мархи Дезал❄️
 #profile-update-interval: 1
 #support-url: https://t.me/rjsxrd
 #profile-web-page-url: https://github.com/whoahaow/rjsxrd
-#announce: t.me/rjsxrd · 300 configs · last update: 05:20 23/11/2026
-#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#announce: t.me/graf · 5 configs · last update: 05:20 25/11/2026
+#subscription-userinfo: upload=0; download=0; total=0; expire=1798761602
 
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@57.129.83.85:19999#%F0%9F%87%AA%F0%9F%87%BA%20AetrisVPN%20t.me%2Frjsxrd
 vless://cfd6ce74-f4c5-4815-bba4-2fd0fa77bf4e@109.107.189.69:8443?security=reality&type=tcp&sni=gw-721bd5.dobry.monster&host=gw-721bd5.dobry.monster&flow=xtls-rprx-vision&pbk=q1EhO97gyUBlF7LiAfeAESI0O2Mg95T4yIk7keOnMEE&sid=0912cc7f28aa26ba&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20AetrisVPN%20t.me%2Frjsxrd
